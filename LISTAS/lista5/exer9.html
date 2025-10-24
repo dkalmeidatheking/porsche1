@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercicio 9</title>
+    <style>
+        .card {
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            width: 220px;
+            padding: 10px;
+            margin: 10px;
+            text-align: center;
+            position: relative;
+        }
+        .card img {
+            border-radius: 10px;
+            width: 100%;
+        }
+        .card {
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            width: 220px;
+            padding: 10px;
+            margin: 10px;
+            text-align: center;
+            position: relative;
+            overflow: hidden; /* ensure badge is clipped by rounded corners */
+        }
+
+        .tag-oferta {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background-color: red;
+            color: white;
+            padding: 4px 8px;
+            border-radius: 5px;
+            font-size: 14px;
+            z-index: 2; /* sit above the image */
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="tag-oferta">Somente Hoje</div>
+    <img src="https://images.tcdn.com.br/img/img_prod/1084961/tenis_lv_trainer_white_blue_jeans_couro_legitimo_linha_premium_2322_1_9d748f73e20ef902c100b090e8b51940.jpg" width="200px">
+    <h2>Titulo do Card</h2>
+    <p>Pequena descrição do conteúdo</p>
+</div>
+
+<div class="card">
+    <img src="https://acdn-us.mitiendanube.com/stores/001/919/723/products/img_9621-f403d53f89879817d917188822367920-640-0.jpeg" width="200px">
+    <h2>Titulo do Card</h2>
+    <p>Pequena descrição do conteúdo</p>
+</div>
+
+<div class="card">
+    <img src="https://dcdn-us.mitiendanube.com/stores/002/743/006/products/big6-d94de28ef17d0f399217047684446792-1024-1024.jpg" width="200px">
+    <h2>Titulo do Card</h2>
+    <p>Pequena descrição do conteúdo</p>
+</div>
+
+<div class="card">
+    <img src="https://acdn-us.mitiendanube.com/stores/004/137/373/products/img_3644-1cccac09a6153f815017208282082874-1024-1024.jpeg" width="200px">
+    <h2>Titulo do Card</h2>
+    <p>Pequena descrição do conteúdo</p>
+</div>
+</body>
+</html>
